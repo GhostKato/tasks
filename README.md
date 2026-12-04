@@ -8,7 +8,7 @@ All user data is stored securely in **Firebase**, while global state is managed 
 
 ![home](./readme-images/main.png)
 
----
+
 
 ## Features:
 
@@ -65,7 +65,7 @@ All user data is stored securely in **Firebase**, while global state is managed 
    - Smooth animations and optimized performance even with large data sets.
    - Responsive interface for various screen sizes.
 
----
+
 
 ## Stages of Implementation:
 
@@ -91,7 +91,7 @@ All user data is stored securely in **Firebase**, while global state is managed 
 
    - Building a release APK and publishing the project on GitHub.
 
----
+
 
 ## Advantages of Using:
 
@@ -101,7 +101,7 @@ All user data is stored securely in **Firebase**, while global state is managed 
 - Data synchronization via Firebase.
 - Smooth user experience with loading indicators and animations.
 
----
+
 
 ## Technologies Used:
 
