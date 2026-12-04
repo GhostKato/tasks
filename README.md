@@ -1,6 +1,6 @@
 # Individual project: tasks
 
-### Description:
+## Description:
 
 **Tasks** is a mobile application for personal task management, designed to make planning and organization simple, efficient, and visually clear.  
 Users can register, create their own tasks, edit or delete them, and customize the app’s appearance and behavior to fit their preferences.  
@@ -10,7 +10,7 @@ All user data is stored securely in **Firebase**, while global state is managed 
 
 ---
 
-### Features:
+## Features:
 
 1. **User Interface:**
 
@@ -67,7 +67,7 @@ All user data is stored securely in **Firebase**, while global state is managed 
 
 ---
 
-### Stages of Implementation:
+## Stages of Implementation:
 
 1. **Interface Design:**
 
@@ -93,7 +93,7 @@ All user data is stored securely in **Firebase**, while global state is managed 
 
 ---
 
-### Advantages of Using:
+## Advantages of Using:
 
 - Organized task management.
 - Flexible interface customization.
@@ -103,7 +103,7 @@ All user data is stored securely in **Firebase**, while global state is managed 
 
 ---
 
-### Technologies Used:
+## Technologies Used:
 
 1. **Languages:**
 
